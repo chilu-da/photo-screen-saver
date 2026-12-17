@@ -11,7 +11,3 @@ python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python main.py
 ```
-
-Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
-
-単体で起動するアプリです。OSのスクリーンセーバー設定への登録はまだできません。
